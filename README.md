@@ -4,7 +4,17 @@ I’m an automation engineer in Ecuador. I started in technical support and now 
 
 I like problems where a result looks convincing and still needs a second check.
 
-### Three experiments you can run
+### Interactive graphics
+
+[![Three mathematical illustrations from Field Instruments](https://raw.githubusercontent.com/cecter/field-instruments/main/docs/gallery.webp)](https://github.com/cecter/field-instruments)
+
+[Field Instruments](https://github.com/cecter/field-instruments) turns a few lines of HTML into drawings that respond to a pointer or touch. [Try Focus pair](https://cecilautomations.com/) on the homepage.
+
+### Experiments you can run
+
+**[Can you measure a duct with an echo?](https://github.com/cecter/aerospace-experiments/blob/main/inverse-acoustics.ipynb)**
+
+Fit the echo in PyTorch and TensorFlow, then predict what a second microphone will hear. See where a neural network goes wrong when the pipe gets wider than anything in its training data.
 
 **[How much of an orbit’s rotation is real?](https://github.com/cecter/aerospace-experiments)**
 
